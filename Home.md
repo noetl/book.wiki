@@ -1,1 +1,44 @@
-Welcome to the book wiki!
+# The NoETL Book — wiki
+
+This wiki is the book's **coordination space**: who is working on what,
+the style guide, decisions, and discussion. The book itself (chapters,
+quizzes, examples) and its spec live in the
+[repo](https://github.com/noetl/book) and change only through PRs.
+
+> ⚠ As of 2026-11-13 the repo files linked below are in open PRs
+> [#1](https://github.com/noetl/book/pull/1) and
+> [#2](https://github.com/noetl/book/pull/2). The links resolve once
+> those merge.
+
+## Start here
+
+| If you want to… | Go to |
+|---|---|
+| See the whole arc of the book and what's ready to write | [Roadmap](Roadmap) (summary) · [`docs/ROADMAP.md`](https://github.com/noetl/book/blob/main/docs/ROADMAP.md) (canonical) |
+| Contribute, or set up your AI agent to contribute | [Contributing](Contributing) · [`CONTRIBUTING.md`](https://github.com/noetl/book/blob/main/CONTRIBUTING.md) |
+| Read the spec | [Spec](Spec) |
+| See who holds which chapter | [Assignments](Assignments) |
+| Check writing conventions | [Style Guide](Style-Guide) |
+| See decisions and open questions | [Decisions](Decisions) |
+| Understand the pedagogy and per-chapter goals | [`docs/BOOK-PLAN.md`](https://github.com/noetl/book/blob/main/docs/BOOK-PLAN.md) |
+| See the table of contents | [`src/SUMMARY.md`](https://github.com/noetl/book/blob/main/src/SUMMARY.md) |
+
+## The book at a glance
+
+| Part | Chapters | Status | Phase |
+|---|---|---|---|
+| I Getting Started | 1 Getting Started · 2 Project: first playbook | REAL | P2 |
+| II The Model | 3 What NoETL Is · 4 Anatomy · 5 Tools · 6 Control Flow · 7 Sub-Playbooks | REAL | P1 (7: P2) |
+| III The Three Runtimes | 8 Local · 9 Daemon · 10 Distributed · 11 Choosing · 12 Project: distributed | REAL | P2–P3 |
+| IV EHDB | 13 EHDB · 14 State substrate · 15 ehgraph | REAL / TARGET / PARTIAL | P4 / P7 / P5 |
+| V Distribution | 16 Catalog · 17 Cross-instance | PARTIAL | P5 |
+| VI Interop & Concurrency | 18 MCP & Agents · 19 Project: MCP + agent · 20 Coroutines | REAL / REAL / TARGET | P5 / P5 / P7 |
+| VII Resources & Performance | 21 Resource Model · 22 Overhead · 23 WASM at the Edge · 24 Project: edge | REAL / PARTIAL / PARTIAL / PARTIAL | P4 / P4 / P6 / P6 |
+| VIII Applied | 25 Bot Fleets · 26 Quantum-readiness case study | PARTIAL | P7 |
+| IX Operations | 27 Deployment · 28 Releases · 29 Rollout · 30 Observability · 31 Credentials · 32 Representation drift | REAL | P4 (32: P7) |
+
+**REAL** = shipped; **PARTIAL** = partly shipped, or behind an off flag;
+**TARGET** = designed, not built. **Ready to write now:** Phases P0–P2
+(tooling, Part II, Part I, local runtime).
+
+Tracking: [noetl/ai-meta#563](https://github.com/noetl/ai-meta/issues/563).
