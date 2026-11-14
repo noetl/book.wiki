@@ -5,10 +5,10 @@ the style guide, decisions, and discussion. The book itself (chapters,
 quizzes, examples) and its spec live in the
 [repo](https://github.com/noetl/book) and change only through PRs.
 
-> ⚠ As of 2026-11-13 the repo files linked below are in open PRs
-> [#1](https://github.com/noetl/book/pull/1) and
-> [#2](https://github.com/noetl/book/pull/2). The links resolve once
-> those merge.
+> 2026-11-13: the skeleton, roadmap, workflow and spec are merged
+> ([#1](https://github.com/noetl/book/pull/1), [#2](https://github.com/noetl/book/pull/2),
+> [#52](https://github.com/noetl/book/pull/52)). Every chapter and task has an issue
+> (#3–#51). **To start, pick an `agent-ok` issue from [Assignments](Assignments).**
 
 ## Start here
 

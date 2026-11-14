@@ -10,7 +10,8 @@
   `specs/001-noetl-book/` and the constitution in
   `.specify/memory/constitution.md`. Write against each chapter's
   acceptance criteria, and update the spec in the same PR when reality
-  changes. Front door: [Spec](Spec).
+  changes. Front door: [Spec](Spec). It is initialised and merged; the
+  issues are #3–#51.
 - **One issue per chapter or task**, labelled type / part / badge /
   phase, with `needs-verification`, `owner-decision` and `agent-ok`
   flags. Status: Todo → In progress → In review (PR) → Done. The issue is

@@ -4,9 +4,10 @@
 |---|---|---|---|
 | 2026-11-13 | The book is an mdBook in `noetl/book`, registered in ai-meta as `repos/book` | owner | ai-meta#563, ai-meta#564 |
 | 2026-11-13 | Pedagogy: Rust Book structure + Brown CEL interactive layer (quizzes, checkpoints, trace visualization) | owner | BOOK-PLAN §2 |
-| 2026-11-13 | Spec-driven with GitHub Spec Kit; spec lives in the repo (`specs/`), the wiki is its front door | owner request, layout proposed | CONTRIBUTING §2 |
+| 2026-11-13 | Spec-driven with GitHub Spec Kit; spec is repo-canonical (`specs/001-noetl-book/`), the wiki Spec page is its front door | owner (accepted) | CONTRIBUTING §2, book#52 |
+| 2026-11-13 | Constitution v1.0.0 ratified | owner (via Phase 0 request) | `.specify/memory/constitution.md` |
 
-## Open (owner)
+## Open (owner) — tracked in [#51](https://github.com/noetl/book/issues/51)
 
 From BOOK-PLAN §9:
 1. Hosting: where the book is published.

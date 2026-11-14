@@ -1,13 +1,51 @@
 # Assignments
 
 Mirrors the issue tracker; **the issue is the source of truth**. Update
-this table when you start work, open a PR, or finish. One active
-assignee per issue.
+this table when you claim, open a PR, or finish. One active assignee
+per issue. To claim: assign yourself, comment `starting: <who/agent>,
+branch <name>`, then edit your row.
 
-| Issue | Chapter / task | Phase | Assignee (person / agent) | Branch | Status | Updated |
+## Ready now (`agent-ok`, P0–P2)
+
+| Issue | Item | Phase | Assignee (person / agent) | Branch | Status | Updated |
 |---|---|---|---|---|---|---|
-| [book#1](https://github.com/noetl/book/pull/1) | Skeleton, outline, BOOK-PLAN | — | Claude Code | `docs/book-skeleton-and-plan` | In review | 2026-11-13 |
-| [book#2](https://github.com/noetl/book/pull/2) | Roadmap, CONTRIBUTING, AGENTS.md | — | Claude Code | `docs/roadmap-and-workflow` | In review | 2026-11-13 |
-| — | P0: seed spec (constitution + spec.md) | P0 | unassigned | — | Todo (no issue yet) | 2026-11-13 |
-| — | P0: CI (build, linkcheck, examples) | P0 | unassigned | — | Todo (no issue yet) | 2026-11-13 |
-| — | P0: labels + one issue per chapter | P0 | unassigned | — | Todo (no issue yet) | 2026-11-13 |
+| [#3](https://github.com/noetl/book/issues/3) | T-01 CI: build + linkcheck | P0 | unassigned | — | Todo | 2026-11-13 |
+| [#4](https://github.com/noetl/book/issues/4) | T-02 Example runner in CI | P0 | unassigned | — | Todo | 2026-11-13 |
+| [#46](https://github.com/noetl/book/issues/46) | Appendix H + Style Guide: quizzes, traces | P0 | unassigned | — | Todo | 2026-11-13 |
+| [#5](https://github.com/noetl/book/issues/5) | T-03 Enable mdbook-quiz + admonish | P1 | unassigned | — | Todo | 2026-11-13 |
+| [#6](https://github.com/noetl/book/issues/6) | T-04 Generate Appendices A–D | P1 | unassigned | — | Todo | 2026-11-13 |
+| [#9](https://github.com/noetl/book/issues/9) | How to Read This Book | P1 | unassigned | — | Todo | 2026-11-13 |
+| [#13](https://github.com/noetl/book/issues/13) | Ch. 03 What NoETL Is | P1 | unassigned | — | Todo | 2026-11-13 |
+| [#14](https://github.com/noetl/book/issues/14) | Ch. 04 Anatomy of a Playbook | P1 | unassigned | — | Todo | 2026-11-13 |
+| [#15](https://github.com/noetl/book/issues/15) | Ch. 05 Tools | P1 | unassigned | — | Todo | 2026-11-13 |
+| [#16](https://github.com/noetl/book/issues/16) | Ch. 06 Control Flow | P1 | unassigned | — | Todo | 2026-11-13 |
+| [#43](https://github.com/noetl/book/issues/43) | Appendix A DSL Reference | P1 | unassigned | — | Todo | 2026-11-13 |
+| [#44](https://github.com/noetl/book/issues/44) | Appendix B Tool Kinds | P1 | unassigned | — | Todo | 2026-11-13 |
+| [#45](https://github.com/noetl/book/issues/45) | Appendix F Myths | P1 | unassigned | — | Todo | 2026-11-13 |
+| [#47](https://github.com/noetl/book/issues/47) | Appendix E Status Ledger | P1 | unassigned | — | Todo | 2026-11-13 |
+| [#50](https://github.com/noetl/book/issues/50) | Appendix G Glossary | P1 | unassigned | — | Todo | 2026-11-13 |
+| [#11](https://github.com/noetl/book/issues/11) | Ch. 01 Getting Started | P2 | unassigned | — | Todo | 2026-11-13 |
+| [#12](https://github.com/noetl/book/issues/12) | Ch. 02 Project: first playbook | P2 | unassigned | — | Todo | 2026-11-13 |
+| [#17](https://github.com/noetl/book/issues/17) | Ch. 07 Sub-Playbooks | P2 | unassigned | — | Todo | 2026-11-13 |
+| [#18](https://github.com/noetl/book/issues/18) | Ch. 08 Local Runtime | P2 | unassigned | — | Todo | 2026-11-13 |
+| [#19](https://github.com/noetl/book/issues/19) | Ch. 09 Daemon | P2 | unassigned | — | Todo | 2026-11-13 |
+| [#20](https://github.com/noetl/book/issues/20) | Ch. 11 Choosing a Runtime | P2 | unassigned | — | Todo | 2026-11-13 |
+| [#10](https://github.com/noetl/book/issues/10) | Introduction | P2 | unassigned | — | Todo | 2026-11-13 |
+
+## Later phases (stubs: refine the spec before starting)
+
+P3 #21 #22 #7 · P4 #23 #31 #32 #37 #38 #39 #40 #41 #48 #49 · P5 #25 #26 #27 #28 #29 ·
+P6 #33 #34 #8 · P7 #24 #30 #35 #36 #42. Full list:
+[tasks.md](https://github.com/noetl/book/blob/main/specs/001-noetl-book/tasks.md).
+
+## Owner
+
+[#51](https://github.com/noetl/book/issues/51): hosting, license, quiz telemetry, Ch. 26 source, edge runner scope.
+
+## Done
+
+| Item | PR | Merged |
+|---|---|---|
+| Skeleton, outline, BOOK-PLAN | [book#1](https://github.com/noetl/book/pull/1) | 2026-11-13 |
+| Roadmap, CONTRIBUTING, AGENTS.md | [book#2](https://github.com/noetl/book/pull/2) | 2026-11-13 |
+| Phase 0: spec-kit, constitution, spec, tasks, labels, issues #3–#51 | [book#52](https://github.com/noetl/book/pull/52) | 2026-11-13 |
