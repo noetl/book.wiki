@@ -9,7 +9,7 @@ branch <name>`, then edit your row.
 
 | Issue | Item | Phase | Assignee (person / agent) | Branch | Status | Updated |
 |---|---|---|---|---|---|---|
-| [#3](https://github.com/noetl/book/issues/3) | T-01 CI: build + linkcheck | P0 | claude (agent) | `p0/ci-build-linkcheck` | In progress | 2026-11-13 |
+| [#3](https://github.com/noetl/book/issues/3) | T-01 CI: build + linkcheck | P0 | claude (agent) | `p0/ci-build-linkcheck` | In review | 2026-11-13 |
 | [#4](https://github.com/noetl/book/issues/4) | T-02 Example runner in CI | P0 | unassigned | — | Todo | 2026-11-13 |
 | [#46](https://github.com/noetl/book/issues/46) | Appendix H + Style Guide: quizzes, traces | P0 | unassigned | — | Todo | 2026-11-13 |
 | [#5](https://github.com/noetl/book/issues/5) | T-03 Enable mdbook-quiz + admonish | P1 | unassigned | — | Todo | 2026-11-13 |
