@@ -12,7 +12,7 @@ branch <name>`, then edit your row.
 | [#3](https://github.com/noetl/book/issues/3) | T-01 CI: build + linkcheck | P0 | claude (agent) | — | Done | 2026-11-13 |
 | [#4](https://github.com/noetl/book/issues/4) | T-02 Example runner in CI | P0 | claude (agent) | — | Done | 2026-11-13 |
 | [#46](https://github.com/noetl/book/issues/46) | Appendix H + Style Guide: quizzes, traces | P0 | unassigned | — | Todo | 2026-11-13 |
-| [#5](https://github.com/noetl/book/issues/5) | T-03 Enable mdbook-quiz + admonish | P1 | claude (agent) | `p1/quiz-admonish` | In progress | 2026-11-13 |
+| [#5](https://github.com/noetl/book/issues/5) | T-03 Enable mdbook-quiz + admonish | P1 | claude (agent) | — | Done | 2026-11-13 |
 | [#6](https://github.com/noetl/book/issues/6) | T-04 Generate Appendices A–D | P1 | unassigned | — | Todo | 2026-11-13 |
 | [#9](https://github.com/noetl/book/issues/9) | How to Read This Book | P1 | unassigned | — | Todo | 2026-11-13 |
 | [#13](https://github.com/noetl/book/issues/13) | Ch. 03 What NoETL Is | P1 | unassigned | — | Todo | 2026-11-13 |
