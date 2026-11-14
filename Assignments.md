@@ -30,7 +30,7 @@ branch <name>`, then edit your row.
 | [#18](https://github.com/noetl/book/issues/18) | Ch. 08 Local Runtime | P2 | claude (agent) | — | Done | 2026-11-13 |
 | [#19](https://github.com/noetl/book/issues/19) | Ch. 09 Daemon | P2 | claude (agent) | — | Done | 2026-11-13 |
 | [#20](https://github.com/noetl/book/issues/20) | Ch. 11 Choosing a Runtime | P2 | claude (agent) | — | Done | 2026-11-13 |
-| [#10](https://github.com/noetl/book/issues/10) | Introduction | P2 | unassigned | — | Todo | 2026-11-13 |
+| [#10](https://github.com/noetl/book/issues/10) | Introduction | P2 | claude (agent) | `p2/introduction` | In progress | 2026-11-13 |
 
 ## Later phases (stubs: refine the spec before starting)
 
