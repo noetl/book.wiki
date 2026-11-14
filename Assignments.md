@@ -22,7 +22,7 @@ branch <name>`, then edit your row.
 | [#43](https://github.com/noetl/book/issues/43) | Appendix A DSL Reference | P1 | claude (agent) | — | Done | 2026-11-13 |
 | [#44](https://github.com/noetl/book/issues/44) | Appendix B Tool Kinds | P1 | claude (agent) | — | Done | 2026-11-13 |
 | [#45](https://github.com/noetl/book/issues/45) | Appendix F Myths | P1 | claude (agent) | — | Done | 2026-11-13 |
-| [#47](https://github.com/noetl/book/issues/47) | Appendix E Status Ledger | P1 | unassigned | — | Todo | 2026-11-13 |
+| [#47](https://github.com/noetl/book/issues/47) | Appendix E Status Ledger | P1 | claude (agent) | `p1/appendix-e-ledger` | In progress | 2026-11-13 |
 | [#50](https://github.com/noetl/book/issues/50) | Appendix G Glossary | P1 | unassigned | — | Todo | 2026-11-13 |
 | [#11](https://github.com/noetl/book/issues/11) | Ch. 01 Getting Started | P2 | unassigned | — | Todo | 2026-11-13 |
 | [#12](https://github.com/noetl/book/issues/12) | Ch. 02 Project: first playbook | P2 | unassigned | — | Todo | 2026-11-13 |
