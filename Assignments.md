@@ -16,7 +16,7 @@ branch <name>`, then edit your row.
 | [#6](https://github.com/noetl/book/issues/6) | T-04 Generate Appendices A–D | P1 | claude (agent) | — | Done | 2026-11-13 |
 | [#9](https://github.com/noetl/book/issues/9) | How to Read This Book | P1 | unassigned | — | Todo | 2026-11-13 |
 | [#13](https://github.com/noetl/book/issues/13) | Ch. 03 What NoETL Is | P1 | unassigned | — | Todo | 2026-11-13 |
-| [#14](https://github.com/noetl/book/issues/14) | Ch. 04 Anatomy of a Playbook | P1 | claude (agent) | `p1/ch04-anatomy` | In progress | 2026-11-13 |
+| [#14](https://github.com/noetl/book/issues/14) | Ch. 04 Anatomy of a Playbook | P1 | claude (agent) | — | Done | 2026-11-13 |
 | [#15](https://github.com/noetl/book/issues/15) | Ch. 05 Tools | P1 | unassigned | — | Todo | 2026-11-13 |
 | [#16](https://github.com/noetl/book/issues/16) | Ch. 06 Control Flow | P1 | unassigned | — | Todo | 2026-11-13 |
 | [#43](https://github.com/noetl/book/issues/43) | Appendix A DSL Reference | P1 | unassigned | — | Todo | 2026-11-13 |
