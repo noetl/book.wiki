@@ -25,7 +25,7 @@ branch <name>`, then edit your row.
 | [#47](https://github.com/noetl/book/issues/47) | Appendix E Status Ledger | P1 | claude (agent) | — | Done | 2026-11-13 |
 | [#50](https://github.com/noetl/book/issues/50) | Appendix G Glossary | P1 | claude (agent) | — | Done | 2026-11-13 |
 | [#11](https://github.com/noetl/book/issues/11) | Ch. 01 Getting Started | P2 | claude (agent) | `p2/ch01-getting-started` | In progress | 2026-11-13 |
-| [#12](https://github.com/noetl/book/issues/12) | Ch. 02 Project: first playbook | P2 | unassigned | — | Todo | 2026-11-13 |
+| [#12](https://github.com/noetl/book/issues/12) | Ch. 02 Project: first playbook | P2 | claude (agent) | `p2/ch02-project` | In progress | 2026-11-13 |
 | [#17](https://github.com/noetl/book/issues/17) | Ch. 07 Sub-Playbooks | P2 | unassigned | — | Todo | 2026-11-13 |
 | [#18](https://github.com/noetl/book/issues/18) | Ch. 08 Local Runtime | P2 | unassigned | — | Todo | 2026-11-13 |
 | [#19](https://github.com/noetl/book/issues/19) | Ch. 09 Daemon | P2 | unassigned | — | Todo | 2026-11-13 |
