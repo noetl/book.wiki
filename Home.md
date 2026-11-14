@@ -42,3 +42,9 @@ quizzes, examples) and its spec live in the
 (tooling, Part II, Part I, local runtime).
 
 Tracking: [noetl/ai-meta#563](https://github.com/noetl/ai-meta/issues/563).
+
+## Progress
+
+_Merged: none yet (content). In progress: see [Assignments](Assignments)._
+
+_Last refreshed: 2026-11-13_
