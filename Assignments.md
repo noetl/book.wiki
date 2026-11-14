@@ -49,3 +49,7 @@ P6 #33 #34 #8 · P7 #24 #30 #35 #36 #42. Full list:
 | Skeleton, outline, BOOK-PLAN | [book#1](https://github.com/noetl/book/pull/1) | 2026-11-13 |
 | Roadmap, CONTRIBUTING, AGENTS.md | [book#2](https://github.com/noetl/book/pull/2) | 2026-11-13 |
 | Phase 0: spec-kit, constitution, spec, tasks, labels, issues #3–#51 | [book#52](https://github.com/noetl/book/pull/52) | 2026-11-13 |
+| T-01 CI, T-02 runner, T-03 quizzes, T-04 generated appendices | #53, #54, #55, #57 | 2026-11-13 |
+| Appendix H, F, A, B, E, G; How to Read | #56, #61, #62, #63, #66, #67, #65 | 2026-11-13 |
+| Ch. 4, 5, 6 | #58, #59, #60 | 2026-11-13 |
+| Ch. 1, 2, 7, 8, 9, 11; Introduction | #68, #69, #71, #70, #72, #73, #74 | 2026-11-14 |

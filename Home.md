@@ -45,6 +45,9 @@ Tracking: [noetl/ai-meta#563](https://github.com/noetl/ai-meta/issues/563).
 
 ## Progress
 
-_Merged: none yet (content). In progress: see [Assignments](Assignments)._
+**45 of 134 pages written** (see the generated [status ledger](https://github.com/noetl/book/blob/main/src/appendix-05-status-ledger.md)).
+Merged: P0 tooling (CI, example runner, quizzes, generated Appendices A–D), Part I (Ch. 1–2), Part II Ch. 4–7, Part III Ch. 8, 9, 11, How to Read, Introduction, Appendices A, B, E, F, G, H.
+**Held for owner:** Ch. 3 ([book#64](https://github.com/noetl/book/pull/64)), spec AC3 vs server code on internal-catalog storage; question on [#51](https://github.com/noetl/book/issues/51).
+Next phase: P3 (Ch. 10, 12, trace visualizer).
 
-_Last refreshed: 
+_Last refreshed: 2026-11-14_
