@@ -32,9 +32,17 @@ branch <name>`, then edit your row.
 | [#20](https://github.com/noetl/book/issues/20) | Ch. 11 Choosing a Runtime | P2 | claude (agent) | — | Done | 2026-11-13 |
 | [#10](https://github.com/noetl/book/issues/10) | Introduction | P2 | claude (agent) | — | Done | 2026-11-13 |
 
+## P3 (specified 2026-11-15, [book#76](https://github.com/noetl/book/pull/76))
+
+| Issue | Item | Phase | Assignee (person / agent) | Branch | Status | Updated |
+|---|---|---|---|---|---|---|
+| [#21](https://github.com/noetl/book/issues/21) | Ch. 10 Distributed Runtime | P3 | claude (agent) | `p3/ch10-distributed-runtime` | In progress | 2026-11-15 |
+| [#7](https://github.com/noetl/book/issues/7) | T-05 noetl-trace | P3 | claude (agent) | `t05/trace-fold` | Blocked: needs a captured trace | 2026-11-15 |
+| [#22](https://github.com/noetl/book/issues/22) | Ch. 12 Project: Distributed | P3 | — | — | Blocked: needs a release-image kind stack | 2026-11-15 |
+
 ## Later phases (stubs: refine the spec before starting)
 
-P3 #21 #22 #7 · P4 #23 #31 #32 #37 #38 #39 #40 #41 #48 #49 · P5 #25 #26 #27 #28 #29 ·
+P4 #23 #31 #32 #37 #38 #39 #40 #41 #48 #49 · P5 #25 #26 #27 #28 #29 ·
 P6 #33 #34 #8 · P7 #24 #30 #35 #36 #42. Full list:
 [tasks.md](https://github.com/noetl/book/blob/main/specs/001-noetl-book/tasks.md).
 
