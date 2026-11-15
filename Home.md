@@ -50,4 +50,4 @@ Merged: P0 tooling (CI, example runner, quizzes, generated Appendices A–D), Pa
 **Held for owner:** Ch. 3 ([book#64](https://github.com/noetl/book/pull/64)), spec AC3 vs server code on internal-catalog storage; question on [#51](https://github.com/noetl/book/issues/51).
 Next phase: P3 (Ch. 10, 12, trace visualizer).
 
-_Last refreshed: 2026-11-14_
+_Last refreshed: 
