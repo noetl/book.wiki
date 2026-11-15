@@ -45,8 +45,8 @@ branch <name>`, then edit your row.
 | Issue | Item | Phase | Assignee (person / agent) | Branch | Status | Updated |
 |---|---|---|---|---|---|---|
 | [#31](https://github.com/noetl/book/issues/31) | Ch. 21 Resource Model | P4 | claude (agent) | — | Done (#79) | 2026-11-15 |
-| [#48](https://github.com/noetl/book/issues/48) | Appendix C flags (generated) | P4 | claude (agent) | — | Ready | 2026-11-15 |
-| [#49](https://github.com/noetl/book/issues/49) | Appendix D resource model (generated) | P4 | claude (agent) | — | Ready | 2026-11-15 |
+| [#48](https://github.com/noetl/book/issues/48) | Appendix C flags (generated) | P4 | claude (agent) | — | Done (#81) | 2026-11-15 |
+| [#49](https://github.com/noetl/book/issues/49) | Appendix D resource model (generated) | P4 | claude (agent) | — | Done (#80) | 2026-11-15 |
 
 ## Later phases (stubs: refine the spec before starting)
 
