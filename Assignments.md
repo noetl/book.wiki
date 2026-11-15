@@ -36,7 +36,7 @@ branch <name>`, then edit your row.
 
 | Issue | Item | Phase | Assignee (person / agent) | Branch | Status | Updated |
 |---|---|---|---|---|---|---|
-| [#21](https://github.com/noetl/book/issues/21) | Ch. 10 Distributed Runtime | P3 | claude (agent) | `p3/ch10-distributed-runtime` | In progress | 2026-11-15 |
+| [#21](https://github.com/noetl/book/issues/21) | Ch. 10 Distributed Runtime | P3 | claude (agent) | — | 10.0–10.4 merged (#77); 10.5 blocked on a captured trace | 2026-11-15 |
 | [#7](https://github.com/noetl/book/issues/7) | T-05 noetl-trace | P3 | claude (agent) | `t05/trace-fold` | Blocked: needs a captured trace | 2026-11-15 |
 | [#22](https://github.com/noetl/book/issues/22) | Ch. 12 Project: Distributed | P3 | — | — | Blocked: needs a release-image kind stack | 2026-11-15 |
 
