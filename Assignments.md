@@ -45,12 +45,13 @@ branch <name>`, then edit your row.
 | Issue | Item | Phase | Assignee (person / agent) | Branch | Status | Updated |
 |---|---|---|---|---|---|---|
 | [#31](https://github.com/noetl/book/issues/31) | Ch. 21 Resource Model | P4 | claude (agent) | — | Done (#79) | 2026-11-15 |
+| [#23](https://github.com/noetl/book/issues/23) | Ch. 13 EHDB | P4 | claude (agent) | — | Done (#83) | 2026-11-15 |
 | [#48](https://github.com/noetl/book/issues/48) | Appendix C flags (generated) | P4 | claude (agent) | — | Done (#81) | 2026-11-15 |
 | [#49](https://github.com/noetl/book/issues/49) | Appendix D resource model (generated) | P4 | claude (agent) | — | Done (#80) | 2026-11-15 |
 
 ## Later phases (stubs: refine the spec before starting)
 
-P4 #23 #32 #37 #38 #39 #40 #41 · P5 #25 #26 #27 #28 #29 ·
+P4 #32 #37 #38 #39 #40 #41 · P5 #25 #26 #27 #28 #29 ·
 P6 #33 #34 #8 · P7 #24 #30 #35 #36 #42. Full list:
 [tasks.md](https://github.com/noetl/book/blob/main/specs/001-noetl-book/tasks.md).
 
