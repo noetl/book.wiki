@@ -48,6 +48,7 @@ branch <name>`, then edit your row.
 | [#23](https://github.com/noetl/book/issues/23) | Ch. 13 EHDB | P4 | claude (agent) | — | Done (#83) | 2026-11-15 |
 | [#48](https://github.com/noetl/book/issues/48) | Appendix C flags (generated) | P4 | claude (agent) | — | Done (#81) | 2026-11-15 |
 | [#49](https://github.com/noetl/book/issues/49) | Appendix D resource model (generated) | P4 | claude (agent) | — | Done (#80) | 2026-11-15 |
+| [#41](https://github.com/noetl/book/issues/41) | Ch. 31 Credentials and Secrets | P4 | claude (agent) | — | Done (#94) | 2026-11-15 |
 | [#39](https://github.com/noetl/book/issues/39) | Ch. 29 Rollout and Rollback Discipline | P4 | claude (agent) | — | Done (#91) | 2026-11-15 |
 | [#37](https://github.com/noetl/book/issues/37) | Ch. 27 Deployment Modes | P4 | claude (agent) | — | Done (#90) | 2026-11-15 |
 | [#38](https://github.com/noetl/book/issues/38) | Ch. 28 Releases and Version Pinning | P4 | claude (agent) | — | Done (#88) | 2026-11-15 |
@@ -55,7 +56,7 @@ branch <name>`, then edit your row.
 
 ## Later phases (stubs: refine the spec before starting)
 
-P4 #32 #41 · P5 #25 #26 #27 #28 #29 ·
+P4 #32 · P5 #25 #26 #27 #28 #29 ·
 P6 #33 #34 #8 · P7 #24 #30 #35 #36 #42. Full list:
 [tasks.md](https://github.com/noetl/book/blob/main/specs/001-noetl-book/tasks.md).
 
