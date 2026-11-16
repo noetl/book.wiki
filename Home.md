@@ -45,12 +45,13 @@ Tracking: [noetl/ai-meta#563](https://github.com/noetl/ai-meta/issues/563).
 
 ## Progress
 
-**76 of 134 pages written** (see the generated [status ledger](https://github.com/noetl/book/blob/main/src/appendix-05-status-ledger.md)).
+**77 of 134 pages written** (see the generated [status ledger](https://github.com/noetl/book/blob/main/src/appendix-05-status-ledger.md)).
 Merged: P0 tooling (CI, example runner, quizzes, generated Appendices A–D), Part I (Ch. 1–2), Part II Ch. 4–7, Part III Ch. 8, 9, 11, How to Read, Introduction, Appendices A, B, E, F, G, H.
 **Ch. 3 landed** ([book#64](https://github.com/noetl/book/pull/64), 2026-11-15): 3.4 is PARTIAL. EHDB-only internal catalog is the target; Postgres by default at server v3.161.2 ([#51](https://github.com/noetl/book/issues/51)).
 **P4 operations:** Ch. 30 ([book#86](https://github.com/noetl/book/pull/86)) merged 2026-11-15.
 **P4 operations:** Ch. 28 ([book#88](https://github.com/noetl/book/pull/88)) merged 2026-11-15.
 **P4 operations:** Ch. 27 ([book#90](https://github.com/noetl/book/pull/90)) merged 2026-11-15.
+**P4 operations:** Ch. 29 ([book#91](https://github.com/noetl/book/pull/91)) merged 2026-11-15.
 Next phase: P3 (Ch. 10, 12, trace visualizer).
 
 _Last refreshed: 
