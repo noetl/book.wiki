@@ -54,6 +54,16 @@ branch <name>`, then edit your row.
 | [#38](https://github.com/noetl/book/issues/38) | Ch. 28 Releases and Version Pinning | P4 | claude (agent) | — | Done (#88) | 2026-11-15 |
 | [#40](https://github.com/noetl/book/issues/40) | Ch. 30 Observability and Alerting | P4 | claude (agent) | — | Done (#86) | 2026-11-15 |
 
+## Part X — In Practice: Case Studies (outline in review, [book#100](https://github.com/noetl/book/pull/100))
+
+| Issue | Item | Phase | Assignee (person / agent) | Branch | Status | Updated |
+|---|---|---|---|---|---|---|
+| [#99](https://github.com/noetl/book/issues/99) | Part X outline: structure + samples | P5 | claude (agent) | `spec/part-x-case-studies` | PR #100 open, CI green; awaiting owner review | 2026-11-17 |
+| [#95](https://github.com/noetl/book/issues/95) | Ch. 33 Travel Playbooks | P5 | claude (agent) | — | 33.2 written in #100; open: profile `suggest_pois` policy rule unverified | 2026-11-17 |
+| [#96](https://github.com/noetl/book/issues/96) | Ch. 34 Authentication and Authorization | P5 | — | — | Outlined; role grants / verified email not on `main` yet | 2026-11-17 |
+| [#97](https://github.com/noetl/book/issues/97) | Ch. 35 Quantum Pipeline on the Local Runtime | P5 | claude (agent) | — | 35.2 written in #100; open: which binary is "NoETL 5.3.2" | 2026-11-17 |
+| [#98](https://github.com/noetl/book/issues/98) | Ch. 36 Standing Up the Platform | P5 | — | — | Outlined | 2026-11-17 |
+
 ## Later phases (stubs: refine the spec before starting)
 
 P4 #32 · P5 #25 #26 #27 #28 #29 ·

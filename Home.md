@@ -36,6 +36,7 @@ quizzes, examples) and its spec live in the
 | VII Resources & Performance | 21 Resource Model · 22 Overhead · 23 WASM at the Edge · 24 Project: edge | REAL / PARTIAL / PARTIAL / PARTIAL | P4 / P4 / P6 / P6 |
 | VIII Applied | 25 Bot Fleets · 26 Quantum-readiness case study | PARTIAL | P7 |
 | IX Operations | 27 Deployment · 28 Releases · 29 Rollout · 30 Observability · 31 Credentials · 32 Representation drift | REAL | P4 (32: P7) |
+| X In Practice: Case Studies *(outline in review, [book#100](https://github.com/noetl/book/pull/100))* | 33 Travel playbooks · 34 Auth · 35 Quantum pipeline (local runtime) · 36 Standing up the platform | REAL / PARTIAL / REAL / PARTIAL | P5 |
 
 **REAL** = shipped; **PARTIAL** = partly shipped, or behind an off flag;
 **TARGET** = designed, not built. **Ready to write now:** Phases P0–P2
@@ -53,6 +54,7 @@ Merged: P0 tooling (CI, example runner, quizzes, generated Appendices A–D), Pa
 **P4 operations:** Ch. 27 ([book#90](https://github.com/noetl/book/pull/90)) merged 2026-11-15.
 **P4 operations:** Ch. 29 ([book#91](https://github.com/noetl/book/pull/91)) merged 2026-11-15.
 **P4 operations:** Ch. 31 ([book#94](https://github.com/noetl/book/pull/94)) merged 2026-11-15; Ch. 13.5 REAL ([book#92](https://github.com/noetl/book/pull/92)).
+**Part X case studies (2026-11-17):** outline + samples 33.2 and 35.2 in review ([book#100](https://github.com/noetl/book/pull/100), tracking [#99](https://github.com/noetl/book/issues/99); chapters #95–#98). When it merges the book is 80 of 156 pages.
 Next phase: P3 (Ch. 10, 12, trace visualizer).
 
 _Last refreshed: 
