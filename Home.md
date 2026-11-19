@@ -29,7 +29,7 @@ quizzes, examples) and its spec live in the
 |---|---|---|---|
 | I Getting Started | 1 Getting Started · 2 Project: first playbook | REAL | P2 |
 | II The Model | 3 What NoETL Is · 4 Anatomy · 5 Tools · 6 Control Flow · 7 Sub-Playbooks | REAL | P1 (7: P2) |
-| III The Three Runtimes | 8 Local · 9 Daemon · 10 Distributed · 11 Choosing · 12 Project: distributed | REAL | P2–P3 |
+| III The Three Runtimes | 8 Local · 9 Daemon · 10 Distributed · 11 Choosing a runtime, and when not to use NoETL *(11.1–11.7 outlined, [book#107](https://github.com/noetl/book/pull/107))* · 12 Project: distributed | REAL | P2–P3 (11.1–11.7: P5) |
 | IV EHDB | 13 EHDB · 14 State substrate · 15 ehgraph | REAL / TARGET / PARTIAL | P4 / P7 / P5 |
 | V Distribution | 16 Catalog · 17 Cross-instance | PARTIAL | P5 |
 | VI Interop & Concurrency | 18 MCP & Agents · 19 Project: MCP + agent · 20 Coroutines | REAL / REAL / TARGET | P5 / P5 / P7 |
@@ -37,6 +37,7 @@ quizzes, examples) and its spec live in the
 | VIII Applied | 25 Bot Fleets · 26 Case study: quantum pipeline on the local runtime (`noetl/quantum`) | PARTIAL / REAL | P7 / P5 |
 | IX Operations | 27 Deployment · 28 Releases · 29 Rollout · 30 Observability · 31 Credentials · 32 Representation drift | REAL | P4 (32: P7) |
 | X In Practice: Case Studies | 33 Travel playbooks · 34 Auth · 35 Standing up the platform | REAL / PARTIAL / PARTIAL | P5 |
+| XI Data Pipelines: Lineage, Governance and Mesh *(outline in review, [book#107](https://github.com/noetl/book/pull/107))* | 36 Data lineage · 37 Data governance · 38 Data mesh | PARTIAL | P5 |
 
 **REAL** = shipped; **PARTIAL** = partly shipped, or behind an off flag;
 **TARGET** = designed, not built. **Ready to write now:** Phases P0–P2
@@ -46,7 +47,7 @@ Tracking: [noetl/ai-meta#563](https://github.com/noetl/ai-meta/issues/563).
 
 ## Progress
 
-**80 of 156 pages written** (see the generated [status ledger](https://github.com/noetl/book/blob/main/src/appendix-05-status-ledger.md)).
+**80 of 152 pages written** (see the generated [status ledger](https://github.com/noetl/book/blob/main/src/appendix-05-status-ledger.md)).
 Merged: P0 tooling (CI, example runner, quizzes, generated Appendices A–D), Part I (Ch. 1–2), Part II Ch. 4–7, Part III Ch. 8, 9, 11, How to Read, Introduction, Appendices A, B, E, F, G, H.
 **Ch. 3 landed** ([book#64](https://github.com/noetl/book/pull/64), 2026-11-15): 3.4 is PARTIAL. EHDB-only internal catalog is the target; Postgres by default at server v3.161.2 ([#51](https://github.com/noetl/book/issues/51)).
 **P4 operations:** Ch. 30 ([book#86](https://github.com/noetl/book/pull/86)) merged 2026-11-15.
@@ -54,7 +55,8 @@ Merged: P0 tooling (CI, example runner, quizzes, generated Appendices A–D), Pa
 **P4 operations:** Ch. 27 ([book#90](https://github.com/noetl/book/pull/90)) merged 2026-11-15.
 **P4 operations:** Ch. 29 ([book#91](https://github.com/noetl/book/pull/91)) merged 2026-11-15.
 **P4 operations:** Ch. 31 ([book#94](https://github.com/noetl/book/pull/94)) merged 2026-11-15; Ch. 13.5 REAL ([book#92](https://github.com/noetl/book/pull/92)).
-**Case studies:** Part X outline + samples 33.2 and 35.2 merged 2026-11-19 ([book#100](https://github.com/noetl/book/pull/100), [#99](https://github.com/noetl/book/issues/99)). Owner decided #51 Q4 (swap): the public quantum study becomes **Ch. 26** and the private study is retired (#36); Part X becomes 33–35. That change is in review in [book#101](https://github.com/noetl/book/pull/101); after it merges the book is 80 of 152 pages.
+**Case studies:** Part X merged ([book#100](https://github.com/noetl/book/pull/100)); Ch. 26 is the public quantum study ([book#101](https://github.com/noetl/book/pull/101), merged 2026-11-19; #51 Q4).
+**Honest positioning + data pipelines (2026-11-19):** outline and samples 11.2 and 36.1 in review ([book#107](https://github.com/noetl/book/pull/107), [#106](https://github.com/noetl/book/issues/106); chapters #102–#105). After it merges the book is 82 of 175 pages.
 Next phase: P3 (Ch. 10, 12, trace visualizer).
 
 _Last refreshed: 

@@ -3,7 +3,7 @@
 > Mirror of [`docs/ROADMAP.md`](https://github.com/noetl/book/blob/main/docs/ROADMAP.md), which is
 > **canonical**. It has one paragraph per chapter. If this page and the
 > repo disagree, the repo is right; fix this page.
-> Last synced: 2026-11-19.
+> Last synced: 2026-11-19 (Part XI added).
 
 ## Phases
 
@@ -14,7 +14,7 @@
 | P2 | Ch. 1, 2, 7, 8, 9, 11, Introduction | **now** |
 | P3 | Ch. 10, 12 + the `noetl-trace` visualizer | now (needs P0 CI + kind) |
 | P4 | Ch. 13, 21, 22 (measurements), 27–31, Appendices C, D | now |
-| P5 | Ch. 15–19, 20.1; case studies Ch. 26, 33–35 | now, with care over flag states |
+| P5 | Ch. 15–19, 20.1; case studies Ch. 26, 33–35; Ch. 11.1–11.7; Part XI | now, with care over flag states |
 | P6 | Ch. 23–24 + the in-browser runner | after the runner exists |
 | P7 | Ch. 14, 20, 22.3, 25, 32 | later |
 
@@ -47,3 +47,8 @@
   real ecosystem projects read at a pinned commit: the travel playbooks
   (33), auth, deny by default with two roles (34), and standing up the
   platform (35).
+- **XI Data Pipelines: Lineage, Governance and Mesh** (PARTIAL, P5;
+  [book#107](https://github.com/noetl/book/pull/107)): execution lineage
+  for free, data lineage declared by the author; governance with its gaps
+  first; the data-mesh principles against what exists. Ch. 11 also gains
+  11.1–11.7, *when not to use NoETL*.
