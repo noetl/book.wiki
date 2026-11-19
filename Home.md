@@ -34,9 +34,9 @@ quizzes, examples) and its spec live in the
 | V Distribution | 16 Catalog · 17 Cross-instance | PARTIAL | P5 |
 | VI Interop & Concurrency | 18 MCP & Agents · 19 Project: MCP + agent · 20 Coroutines | REAL / REAL / TARGET | P5 / P5 / P7 |
 | VII Resources & Performance | 21 Resource Model · 22 Overhead · 23 WASM at the Edge · 24 Project: edge | REAL / PARTIAL / PARTIAL / PARTIAL | P4 / P4 / P6 / P6 |
-| VIII Applied | 25 Bot Fleets · 26 Quantum-readiness case study | PARTIAL | P7 |
+| VIII Applied | 25 Bot Fleets · 26 Case study: quantum pipeline on the local runtime (`noetl/quantum`) | PARTIAL / REAL | P7 / P5 |
 | IX Operations | 27 Deployment · 28 Releases · 29 Rollout · 30 Observability · 31 Credentials · 32 Representation drift | REAL | P4 (32: P7) |
-| X In Practice: Case Studies *(outline in review, [book#100](https://github.com/noetl/book/pull/100))* | 33 Travel playbooks · 34 Auth · 35 Quantum pipeline (local runtime) · 36 Standing up the platform | REAL / PARTIAL / REAL / PARTIAL | P5 |
+| X In Practice: Case Studies | 33 Travel playbooks · 34 Auth · 35 Standing up the platform | REAL / PARTIAL / PARTIAL | P5 |
 
 **REAL** = shipped; **PARTIAL** = partly shipped, or behind an off flag;
 **TARGET** = designed, not built. **Ready to write now:** Phases P0–P2
@@ -46,7 +46,7 @@ Tracking: [noetl/ai-meta#563](https://github.com/noetl/ai-meta/issues/563).
 
 ## Progress
 
-**78 of 134 pages written** (see the generated [status ledger](https://github.com/noetl/book/blob/main/src/appendix-05-status-ledger.md)).
+**80 of 156 pages written** (see the generated [status ledger](https://github.com/noetl/book/blob/main/src/appendix-05-status-ledger.md)).
 Merged: P0 tooling (CI, example runner, quizzes, generated Appendices A–D), Part I (Ch. 1–2), Part II Ch. 4–7, Part III Ch. 8, 9, 11, How to Read, Introduction, Appendices A, B, E, F, G, H.
 **Ch. 3 landed** ([book#64](https://github.com/noetl/book/pull/64), 2026-11-15): 3.4 is PARTIAL. EHDB-only internal catalog is the target; Postgres by default at server v3.161.2 ([#51](https://github.com/noetl/book/issues/51)).
 **P4 operations:** Ch. 30 ([book#86](https://github.com/noetl/book/pull/86)) merged 2026-11-15.
@@ -54,7 +54,7 @@ Merged: P0 tooling (CI, example runner, quizzes, generated Appendices A–D), Pa
 **P4 operations:** Ch. 27 ([book#90](https://github.com/noetl/book/pull/90)) merged 2026-11-15.
 **P4 operations:** Ch. 29 ([book#91](https://github.com/noetl/book/pull/91)) merged 2026-11-15.
 **P4 operations:** Ch. 31 ([book#94](https://github.com/noetl/book/pull/94)) merged 2026-11-15; Ch. 13.5 REAL ([book#92](https://github.com/noetl/book/pull/92)).
-**Part X case studies (2026-11-17):** outline + samples 33.2 and 35.2 in review ([book#100](https://github.com/noetl/book/pull/100), tracking [#99](https://github.com/noetl/book/issues/99); chapters #95–#98). When it merges the book is 80 of 156 pages.
+**Case studies:** Part X outline + samples 33.2 and 35.2 merged 2026-11-19 ([book#100](https://github.com/noetl/book/pull/100), [#99](https://github.com/noetl/book/issues/99)). Owner decided #51 Q4 (swap): the public quantum study becomes **Ch. 26** and the private study is retired (#36); Part X becomes 33–35. That change is in review in [book#101](https://github.com/noetl/book/pull/101); after it merges the book is 80 of 152 pages.
 Next phase: P3 (Ch. 10, 12, trace visualizer).
 
 _Last refreshed: 

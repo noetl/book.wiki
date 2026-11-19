@@ -3,7 +3,7 @@
 > Mirror of [`docs/ROADMAP.md`](https://github.com/noetl/book/blob/main/docs/ROADMAP.md), which is
 > **canonical**. It has one paragraph per chapter. If this page and the
 > repo disagree, the repo is right; fix this page.
-> Last synced: 2026-11-17.
+> Last synced: 2026-11-19.
 
 ## Phases
 
@@ -14,9 +14,9 @@
 | P2 | Ch. 1, 2, 7, 8, 9, 11, Introduction | **now** |
 | P3 | Ch. 10, 12 + the `noetl-trace` visualizer | now (needs P0 CI + kind) |
 | P4 | Ch. 13, 21, 22 (measurements), 27–31, Appendices C, D | now |
-| P5 | Ch. 15–19, 20.1; case studies Ch. 33–36 | now, with care over flag states |
+| P5 | Ch. 15–19, 20.1; case studies Ch. 26, 33–35 | now, with care over flag states |
 | P6 | Ch. 23–24 + the in-browser runner | after the runner exists |
-| P7 | Ch. 14, 20, 22.3, 25, 26, 32 | later |
+| P7 | Ch. 14, 20, 22.3, 25, 32 | later |
 
 ## Parts
 
@@ -37,12 +37,13 @@
 - **VII Resources & Performance**: the resource model (REAL), the
   measured per-step overhead and the ranked fixes (PARTIAL), WASM at the
   edge (PARTIAL).
-- **VIII Applied** (PARTIAL, P7): bot fleets vs a shared VM;
-  quantum-readiness case study (needs owner sign-off).
+- **VIII Applied** (PARTIAL / REAL): bot fleets vs a shared VM (P7);
+  Ch. 26, the public quantum pipeline case study on the local runtime
+  (REAL, P5; replaced the private quantum-readiness study, owner decision
+  2026-11-17).
 - **IX Operations** (REAL, P4): deployment, releases, rollout/rollback,
   observability, credentials, keeping knowledge true.
-- **X In Practice: Case Studies** (REAL / PARTIAL, P5; outline in
-  [book#100](https://github.com/noetl/book/pull/100)): real ecosystem
-  projects read at a pinned commit: the travel playbooks, auth
-  (deny by default, two roles), the quantum pipeline on the local
-  runtime, and standing up the platform.
+- **X In Practice: Case Studies** (REAL / PARTIAL, P5; [book#100](https://github.com/noetl/book/pull/100)):
+  real ecosystem projects read at a pinned commit: the travel playbooks
+  (33), auth, deny by default with two roles (34), and standing up the
+  platform (35).

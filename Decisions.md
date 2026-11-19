@@ -13,5 +13,5 @@ From BOOK-PLAN §9:
 1. Hosting: where the book is published.
 2. License for the book text.
 3. Quiz telemetry: none, or anonymous?
-4. Ch. 26 quantum-readiness case study: its source repo is private. Sanitize it or swap it? *(2026-11-17: [book#100](https://github.com/noetl/book/pull/100) proposes Ch. 35, a public case study of `noetl/quantum`; it can sit beside Ch. 26 or replace it. See [#51](https://github.com/noetl/book/issues/51).)*
+4. ~~Ch. 26 quantum-readiness case study: its source repo is private. Sanitize it or swap it?~~ **Decided 2026-11-17 (owner): swap.** Ch. 26 is the public `noetl/quantum` case study ([#97](https://github.com/noetl/book/issues/97), REAL, project level only); the private study is retired ([#36](https://github.com/noetl/book/issues/36), not planned). Part X closes to 33–35. Change: [book#101](https://github.com/noetl/book/pull/101).
 5. Edge runner scope: add an `http` host to the in-browser runner?

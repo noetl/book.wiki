@@ -54,25 +54,25 @@ branch <name>`, then edit your row.
 | [#38](https://github.com/noetl/book/issues/38) | Ch. 28 Releases and Version Pinning | P4 | claude (agent) | — | Done (#88) | 2026-11-15 |
 | [#40](https://github.com/noetl/book/issues/40) | Ch. 30 Observability and Alerting | P4 | claude (agent) | — | Done (#86) | 2026-11-15 |
 
-## Part X — In Practice: Case Studies (outline in review, [book#100](https://github.com/noetl/book/pull/100))
+## Case studies (Part X merged in [book#100](https://github.com/noetl/book/pull/100); Ch. 26 swap in review, [book#101](https://github.com/noetl/book/pull/101))
 
 | Issue | Item | Phase | Assignee (person / agent) | Branch | Status | Updated |
 |---|---|---|---|---|---|---|
-| [#99](https://github.com/noetl/book/issues/99) | Part X outline: structure + samples | P5 | claude (agent) | `spec/part-x-case-studies` | PR #100 open, CI green; awaiting owner review | 2026-11-17 |
-| [#95](https://github.com/noetl/book/issues/95) | Ch. 33 Travel Playbooks | P5 | claude (agent) | — | 33.2 written in #100; open: profile `suggest_pois` policy rule unverified | 2026-11-17 |
+| [#99](https://github.com/noetl/book/issues/99) | Part X outline: structure + samples | P5 | claude (agent) | — | Done (#100, merged 2026-11-19) | 2026-11-19 |
+| [#95](https://github.com/noetl/book/issues/95) | Ch. 33 Travel Playbooks | P5 | claude (agent) | — | 33.2 merged (#100); open: profile `suggest_pois` policy rule unverified | 2026-11-19 |
 | [#96](https://github.com/noetl/book/issues/96) | Ch. 34 Authentication and Authorization | P5 | — | — | Outlined; role grants / verified email not on `main` yet | 2026-11-17 |
-| [#97](https://github.com/noetl/book/issues/97) | Ch. 35 Quantum Pipeline on the Local Runtime | P5 | claude (agent) | — | 35.2 written in #100; open: which binary is "NoETL 5.3.2" | 2026-11-17 |
-| [#98](https://github.com/noetl/book/issues/98) | Ch. 36 Standing Up the Platform | P5 | — | — | Outlined | 2026-11-17 |
+| [#97](https://github.com/noetl/book/issues/97) | **Ch. 26** Quantum Pipeline on the Local Runtime (was 35; replaces private #36) | P5 | claude (agent) | `spec/ch26-quantum-swap-v2` | 26.2 merged (#100 as 35.2); renumber in review #101; open: which binary is "NoETL 5.3.2" | 2026-11-19 |
+| [#98](https://github.com/noetl/book/issues/98) | Ch. 35 Standing Up the Platform (was 36) | P5 | — | — | Outlined; renumber in #101 | 2026-11-19 |
 
 ## Later phases (stubs: refine the spec before starting)
 
 P4 #32 · P5 #25 #26 #27 #28 #29 ·
-P6 #33 #34 #8 · P7 #24 #30 #35 #36 #42. Full list:
+P6 #33 #34 #8 · P7 #24 #30 #35 #42. Full list:
 [tasks.md](https://github.com/noetl/book/blob/main/specs/001-noetl-book/tasks.md).
 
 ## Owner
 
-[#51](https://github.com/noetl/book/issues/51): hosting, license, quiz telemetry, Ch. 26 source, edge runner scope.
+[#51](https://github.com/noetl/book/issues/51): hosting, license, quiz telemetry, edge runner scope (Ch. 26 source decided 2026-11-17: swap; #36 retired).
 
 ## Done
 
