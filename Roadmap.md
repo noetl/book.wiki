@@ -3,7 +3,7 @@
 > Mirror of [`docs/ROADMAP.md`](https://github.com/noetl/book/blob/main/docs/ROADMAP.md), which is
 > **canonical**. It has one paragraph per chapter. If this page and the
 > repo disagree, the repo is right; fix this page.
-> Last synced: 2026-11-19 (Part XI added).
+> Last synced: 2026-11-26 (Ch. 15 ehgraph outlined).
 
 ## Phases
 
@@ -28,7 +28,7 @@
 - **III The Three Runtimes** (REAL, P2–P3): local (`noetl run`),
   daemon (`noetl subscribe` / `serve`), distributed (gateway → server
   → EHDB bus → KEDA pools); the end-to-end trace.
-- **IV EHDB** (REAL / TARGET / PARTIAL): the bus that replaced NATS, the
+- **IV The Substrate: EHDB and ehgraph** (REAL / TARGET / PARTIAL): the bus that replaced NATS, the
   move to EHDB as the state substrate (RFC #355), ehgraph.
 - **V Distribution** (PARTIAL, P5): the content-addressed catalog,
   pinning, discovery, cross-instance import vs delegate.

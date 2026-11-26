@@ -64,19 +64,26 @@ branch <name>`, then edit your row.
 | [#97](https://github.com/noetl/book/issues/97) | **Ch. 26** Quantum Pipeline on the Local Runtime (was 35; replaces private #36) | P5 | claude (agent) | `spec/ch26-quantum-swap-v2` | 26.2 merged; renumber merged (#101); open: which binary is "NoETL 5.3.2" | 2026-11-19 |
 | [#98](https://github.com/noetl/book/issues/98) | Ch. 35 Standing Up the Platform (was 36) | P5 | — | — | Outlined; renumber merged (#101) | 2026-11-19 |
 
-## Honest positioning + data pipelines (outline in review, [book#107](https://github.com/noetl/book/pull/107))
+## Honest positioning + data pipelines (outline merged in [book#107](https://github.com/noetl/book/pull/107), 2026-11-20)
 
 | Issue | Item | Phase | Assignee (person / agent) | Branch | Status | Updated |
 |---|---|---|---|---|---|---|
-| [#106](https://github.com/noetl/book/issues/106) | Outline: when not to use NoETL; Part XI | P5 | claude (agent) | `spec/honest-positioning-and-data-pipelines` | PR #107 open, CI green; awaiting owner review | 2026-11-19 |
-| [#102](https://github.com/noetl/book/issues/102) | Ch. 11.1–11.7 When Not to Use NoETL | P5 | claude (agent) | — | 11.2 written in #107; open: local `rhai` step ~259 ms unexplained | 2026-11-19 |
-| [#103](https://github.com/noetl/book/issues/103) | Ch. 36 Data Lineage | P5 | claude (agent) | — | 36.1 written in #107 | 2026-11-19 |
+| [#106](https://github.com/noetl/book/issues/106) | Outline: when not to use NoETL; Part XI | P5 | claude (agent) | `spec/honest-positioning-and-data-pipelines` | Done (#107, merged 2026-11-20) | 2026-11-26 |
+| [#102](https://github.com/noetl/book/issues/102) | Ch. 11.1–11.7 When Not to Use NoETL | P5 | claude (agent) | — | 11.2 merged (#107); rhai ~259 ms now traced (tools#123, ai-meta#594, unreleased): 11.2 needs a one-line update when it ships | 2026-11-26 |
+| [#103](https://github.com/noetl/book/issues/103) | Ch. 36 Data Lineage | P5 | claude (agent) | — | 36.1 merged (#107) | 2026-11-26 |
 | [#104](https://github.com/noetl/book/issues/104) | Ch. 37 Data Governance | P5 | — | — | Outlined | 2026-11-19 |
 | [#105](https://github.com/noetl/book/issues/105) | Ch. 38 Data Mesh | P5 | — | — | Outlined | 2026-11-19 |
 
+## ehgraph (outline in review, [book#109](https://github.com/noetl/book/pull/109))
+
+| Issue | Item | Phase | Assignee (person / agent) | Branch | Status | Updated |
+|---|---|---|---|---|---|---|
+| [#108](https://github.com/noetl/book/issues/108) | Outline: Ch. 15 ehgraph | P5 | claude (agent) | `spec/ch15-ehgraph-outline` | PR #109 open; awaiting owner review | 2026-11-26 |
+| [#25](https://github.com/noetl/book/issues/25) | Ch. 15 ehgraph (7 sections) | P5 | claude (agent) | — | 15.1, 15.3 written in #109; open: RFC #586 vs the idle prod reading; ehgraph Roadmap.md stale | 2026-11-26 |
+
 ## Later phases (stubs: refine the spec before starting)
 
-P4 #32 · P5 #25 #26 #27 #28 #29 ·
+P4 #32 · P5 #26 #27 #28 #29 ·
 P6 #33 #34 #8 · P7 #24 #30 #35 #42. Full list:
 [tasks.md](https://github.com/noetl/book/blob/main/specs/001-noetl-book/tasks.md).
 
