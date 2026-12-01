@@ -59,9 +59,9 @@ branch <name>`, then edit your row.
 | Issue | Item | Phase | Assignee (person / agent) | Branch | Status | Updated |
 |---|---|---|---|---|---|---|
 | [#99](https://github.com/noetl/book/issues/99) | Part X outline: structure + samples | P5 | claude (agent) | — | Done (#100, merged 2026-11-19) | 2026-11-19 |
-| [#95](https://github.com/noetl/book/issues/95) | Ch. 33 Travel Playbooks | P5 | claude (agent) | — | 33.2 merged (#100); open: profile `suggest_pois` policy rule unverified | 2026-11-19 |
+| [#95](https://github.com/noetl/book/issues/95) | Ch. 33 Travel Playbooks | P5 | cursor (agent) | `cursor/ch33-regression-suite-23ea` | In review: 33.5 in [#111](https://github.com/noetl/book/pull/111); 33.2 merged (#100); open: `suggest_pois` still unverified; 33.1, 33.3, 33.4 unwritten | 2026-12-01 |
 | [#96](https://github.com/noetl/book/issues/96) | Ch. 34 Authentication and Authorization | P5 | — | — | Outlined; role grants / verified email not on `main` yet | 2026-11-17 |
-| [#97](https://github.com/noetl/book/issues/97) | **Ch. 26** Quantum Pipeline on the Local Runtime (was 35; replaces private #36) | P5 | claude (agent) | `spec/ch26-quantum-swap-v2` | 26.2 merged; renumber merged (#101); open: which binary is "NoETL 5.3.2" | 2026-11-19 |
+| [#97](https://github.com/noetl/book/issues/97) | **Ch. 26** Quantum Pipeline on the Local Runtime (was 35; replaces private #36) | P5 | cursor (agent) | `cursor/ch26-shell-escape-23ea` | In review: 26.4 in [#114](https://github.com/noetl/book/pull/114) identifies NoETL 5.3.2 as the PyPI wheel of cli v5.3.2 (2026-10-17); 26.2 merged (#101); open: 26.1, 26.3; playbook wall clock not measured | 2026-12-01 |
 | [#98](https://github.com/noetl/book/issues/98) | Ch. 35 Standing Up the Platform (was 36) | P5 | — | — | Outlined; renumber merged (#101) | 2026-11-19 |
 
 ## Honest positioning + data pipelines (outline merged in [book#107](https://github.com/noetl/book/pull/107), 2026-11-20)
@@ -69,7 +69,7 @@ branch <name>`, then edit your row.
 | Issue | Item | Phase | Assignee (person / agent) | Branch | Status | Updated |
 |---|---|---|---|---|---|---|
 | [#106](https://github.com/noetl/book/issues/106) | Outline: when not to use NoETL; Part XI | P5 | claude (agent) | `spec/honest-positioning-and-data-pipelines` | Done (#107, merged 2026-11-20) | 2026-11-26 |
-| [#102](https://github.com/noetl/book/issues/102) | Ch. 11.1–11.7 When Not to Use NoETL | P5 | claude (agent) | — | 11.2 merged (#107); rhai ~259 ms now traced (tools#123, ai-meta#594, unreleased): 11.2 needs a one-line update when it ships | 2026-11-26 |
+| [#102](https://github.com/noetl/book/issues/102) | Ch. 11.1–11.7 When Not to Use NoETL | P5 | cursor (agent) | `cursor/ch11-rhai-cost-shipped-23ea` | In review: [#110](https://github.com/noetl/book/pull/110) records tools v4.7.2 / CLI v6.4.3 shipped the rhai fix; 6.4.1 ~259 ms row kept; re-measure on CLI ≥ 6.4.3 pending. 11.1, 11.3–11.7 unwritten | 2026-12-01 |
 | [#103](https://github.com/noetl/book/issues/103) | Ch. 36 Data Lineage | P5 | claude (agent) | — | 36.1 merged (#107) | 2026-11-26 |
 | [#104](https://github.com/noetl/book/issues/104) | Ch. 37 Data Governance | P5 | — | — | Outlined | 2026-11-19 |
 | [#105](https://github.com/noetl/book/issues/105) | Ch. 38 Data Mesh | P5 | — | — | Outlined | 2026-11-19 |
