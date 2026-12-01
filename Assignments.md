@@ -74,12 +74,12 @@ branch <name>`, then edit your row.
 | [#104](https://github.com/noetl/book/issues/104) | Ch. 37 Data Governance | P5 | — | — | Outlined | 2026-11-19 |
 | [#105](https://github.com/noetl/book/issues/105) | Ch. 38 Data Mesh | P5 | — | — | Outlined | 2026-11-19 |
 
-## ehgraph (outline in review, [book#109](https://github.com/noetl/book/pull/109))
+## ehgraph (outline in review, [book#109](https://github.com/noetl/book/pull/109); chapter text in [book#112](https://github.com/noetl/book/pull/112))
 
 | Issue | Item | Phase | Assignee (person / agent) | Branch | Status | Updated |
 |---|---|---|---|---|---|---|
-| [#108](https://github.com/noetl/book/issues/108) | Outline: Ch. 15 ehgraph | P5 | claude (agent) | `spec/ch15-ehgraph-outline` | PR #109 open; awaiting owner review | 2026-11-26 |
-| [#25](https://github.com/noetl/book/issues/25) | Ch. 15 ehgraph (7 sections) | P5 | claude (agent) | — | 15.1, 15.3 written in #109; open: RFC #586 vs the idle prod reading; ehgraph Roadmap.md stale | 2026-11-26 |
+| [#108](https://github.com/noetl/book/issues/108) | Outline: Ch. 15 ehgraph | P5 | claude (agent) | `spec/ch15-ehgraph-outline` | PR #109 open; awaiting owner review. Not touched by #112 | 2026-12-01 |
+| [#25](https://github.com/noetl/book/issues/25) | Ch. 15 ehgraph (7 sections) | P5 | cursor cloud agent | `chapter/ch15-ehgraph` | PR [#112](https://github.com/noetl/book/pull/112) open, stacked on #109; 15.1–15.7 written. Do not merge without the owner's OK. Open: RFC #586 "written on prod" vs `graph_written=0` (2026-11-22); Roadmap.md and Architecture.md backup text stale; Embedding.md cites pin `760f572`; Python-driver 6×15=90 recounted, not re-run. Issue comment could not be posted (API 403) | 2026-12-01 |
 
 ## Later phases (stubs: refine the spec before starting)
 
